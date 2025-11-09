@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>სახელი და გვარი</title>
+</head>
+<body>
+
+  <h2>შეიყვანე შენი სახელი და გვარი</h2>
+
+  <input id="name" placeholder="სახელი">
+  <input id="surname" placeholder="გვარი">
+  <button onclick="showFullName()">ჩვენება</button>
+  <button onclick="hideOrShow()">დამალვა / გამოჩენა</button>
+
+  <p id="fullname"></p>
+
+  <script>
+    function showFullName() {
+      let name = document.getElementById("name").value;
+      let surname = document.getElementById("surname").value;
+      document.getElementById("fullname").innerText = name + " " + surname;
+    }
+
+    function hideOrShow() {
+      let full = document.getElementById("fullname");
+      if (full.style.display === "none") {
+        full.style.display = "block";
+      } else {
+        full.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
